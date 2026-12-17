@@ -109,6 +109,18 @@ export default function ElectronicsIndustryPage() {
           sizes="100vw"
           className="object-cover object-center"
         />
+        <video
+          className="mqs-hero-video-reveal absolute inset-0 h-full w-full object-cover object-center"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/assets/ind-electronics-alt.jpg"
+          aria-label="Modern high-tech electronics manufacturing floor"
+        >
+          <source src="/assets/industries/electronics/electronics-header.mp4" type="video/mp4" />
+        </video>
         <div className="absolute inset-0 bg-[#0B5470]/25 mix-blend-color" />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(5,24,35,.98)_0%,rgba(6,30,42,.88)_43%,rgba(5,22,32,.22)_78%,rgba(5,22,32,.12)_100%)] max-md:bg-[linear-gradient(180deg,rgba(5,22,32,.18)_0%,rgba(5,22,32,.92)_58%,#071C28_100%)]" />
 
