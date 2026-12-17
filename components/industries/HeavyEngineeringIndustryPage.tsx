@@ -99,8 +99,6 @@ function Arrow() {
 export default function HeavyEngineeringIndustryPage() {
   return (
     <main className="bg-[#F4F8FA] text-[#41586A]">
-      {/* Licensed industrial-machine film with the existing welding image as a
-          poster and no-video fallback. */}
       <section className="relative min-h-[720px] overflow-hidden bg-[#071C28] max-md:min-h-[680px]">
         <Image
           src="/assets/inset-welder.jpg"
@@ -111,14 +109,6 @@ export default function HeavyEngineeringIndustryPage() {
           sizes="100vw"
           className="object-cover object-[65%_center]"
         />
-        <video
-          className="mqs-hero-video-reveal absolute inset-0 h-full w-full object-cover object-center"
-          autoPlay muted loop playsInline preload="metadata"
-          poster="/assets/inset-welder.jpg"
-          aria-label="Industrial machine components operating in a heavy engineering facility"
-        >
-          <source src="/assets/industries/heavy-engineering/heavy-engineering-header.mp4" type="video/mp4" />
-        </video>
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(5,24,35,.98)_0%,rgba(6,30,42,.88)_43%,rgba(5,22,32,.22)_78%,rgba(5,22,32,.12)_100%)] max-md:bg-[linear-gradient(180deg,rgba(5,22,32,.18)_0%,rgba(5,22,32,.92)_58%,#071C28_100%)]" />
 
         <div className={`${shell} relative z-10 flex min-h-[720px] items-end pb-20 pt-32 max-md:min-h-[680px] max-md:pb-12`}>
