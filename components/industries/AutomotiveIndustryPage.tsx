@@ -100,18 +100,6 @@ export default function AutomotiveIndustryPage() {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <video
-          className="mqs-hero-video-reveal absolute inset-0 h-full w-full object-cover object-center"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          poster="/assets/industries/automotive/exploded-car.png"
-          aria-label="Automotive engine and mechanical technology in motion"
-        >
-          <source src="/assets/industries/automotive/engine-hero.mp4" type="video/mp4" />
-        </video>
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,42,58,.97)_0%,rgba(11,42,58,.88)_40%,rgba(11,42,58,.28)_75%,rgba(11,42,58,.12)_100%)] max-md:bg-[linear-gradient(180deg,rgba(11,42,58,.2)_0%,rgba(11,42,58,.94)_58%,#0B2A3A_100%)]" />
         <div className={`${shell} relative z-10 flex min-h-[720px] items-end pb-20 pt-32 max-md:min-h-[680px] max-md:pb-12`}>
           <div className="max-w-[760px]">
